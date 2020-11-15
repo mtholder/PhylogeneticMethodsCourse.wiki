@@ -464,10 +464,10 @@ to get help and options on the plot function.
 We can also change the root placement to a different edge or node, or to an outgroup.
 ```julia
 rootatnode!(net,"A")
-# R"pdf"("plot2.pdf", width=3, height=3) # uncomment to save as pdf
+R"pdf"("plot2.pdf", width=3, height=3);
 R"par"(mar=[0.5,0.5,0.5,0.5]);           # to reduce margins in next plot
-plot(net, :R, showEdgeNumber=true)
-# R"dev.off"()
+plot(net, :R, showEdgeNumber=true);
+R"dev.off"();
 ```
 
 Warning: we need to be careful with the placement of the root, because

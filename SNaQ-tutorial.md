@@ -111,7 +111,7 @@ We are ready to analyze all loci with MrBayes:
 ```
 # ../scripts/mb.pl input/1_seqgen.tar.gz -m ../scripts/mbblock.txt -o mb-output
 
-Script was called as follows:
+Script was called as follows: for use with a
 perl mb.pl input/1_seqgen.tar.gz -m ../scripts/mbblock.txt -o mb-output
 
 Appending MrBayes block to each gene... done.
@@ -409,21 +409,17 @@ net = readTopology("(((A,(B)#H1:::0.9),(C,#H1:::0.1)),D);")
 writeTopology(net)
 ```
 
-`net`, as obtained above, is a Julia object that can be manipulated inside Julia. For
-example, we can plot it with:
+`net`, as obtained above, is a Julia object that can be manipulated inside Julia. 
 
+If you were running this on your local machine (**not** inside Docker), you could plot it with:
 ```julia
 plot(net, :R);
 ```
+This would open up a new window containing the plot (**Do not close this plot window!**
+Future plots will need to use the same window).
+This new window might not appear if you are running through Docker or on a remote cluster.
 
-This should open up a new window containing the plot. **Do not close this plot window!**
-Future plots will need to use the same window.
-
-This new window might not appear on a remote cluster, if windows are not "forwarded"
-from the remote machine to the local machine (`X` or `X11` forwarding).  
-A first option is to log out of the machine and `ssh` back into that remote machine
-using the `-X` option, like: `ssh -X username@class-xx.jbpc-np.mbl.edu`.  
-A second altertive is to create a pdf (for example) with the plot, and then go fetch
+An alternative to generating a plot in a window is to create a pdf (for example) with the plot, and then go fetch
 that pdf file:
 
 ```julia
@@ -436,9 +432,29 @@ R"dev.off"();
 To see that a pdf file was created, a first step can be to type `;`
 at the julia prompt: this changes the prompt to a shell prompt,
 and then we can type any shell command, such as `ls` or `ls plot*`
-to see if our file was indeed created, or some other command
-to open it or transfer it back.
+to see if our file was indeed created.
 
+### Copy a file from the running docker instance to your local machine
+First **Open a new terminal window without closing the terminal running Docker**
+
+You need to find the name of the running instance. Docker gives each 
+running instance a new, strange name (because you can run multiple instances from 
+the same image, the name of the running instance is different from the image name).
+To find the image name use the following command in the **new** terminal (the one that is not running Julia in the docker container).
+
+    $ docker ps
+
+and note the name of the running container instance.
+When I was testing this, the name was `mystifying_visvesvaraya`, so then I can run the following command
+from the new terminal:
+    
+    $ docker cp mystifying_visvesvaraya:/root/PhyloNetworks.jl.wiki/data_results/baseline.gamma0.3_n30/plot1.pdf .
+
+to copy a path from `/root/PhyloNetworks.jl.wiki/data_results/baseline.gamma0.3_n30/plot1.pdf` in the currently running container to
+my current working directory in the new terminal.
+c
+
+### Phylogenetic network plot
 The hybrid edges are displayed in blue: dark blue for the major edge,
 and light blue for the minor edge.
 There are options to show node/edge numbers, edge length, inheritance probabilities,

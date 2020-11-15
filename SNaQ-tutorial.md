@@ -1,4 +1,4 @@
-Taken (and slightly modified for use with a Docker image) from https://github.com/crsl4/PhyloNetworks.jl/wiki
+**NOTE** MTH did **not** write this content. It is copied from https://github.com/crsl4/PhyloNetworks.jl/wiki (I only made slight modifications because my course is using a Docker image rather than a cluster)
 
 
 from https://github.com/crsl4/PhyloNetworks.jl/wiki/The-Data

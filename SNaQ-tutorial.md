@@ -545,7 +545,7 @@ Read the data into Julia:
 ```julia
 buckyCF = readTableCF("bucky-output/1_seqgen.CFs.csv")
 ```
-or
+or, if we had run RAxML instead of MrBayes, we'd have to use:
 ```julia
 raxmlCF = readTrees2CF("raxml/besttrees.tre", writeTab=false, writeSummary=false)
 ```
@@ -555,7 +555,7 @@ bootstrap trees:
 ```julia
 tre = readTopology("bucky-output/1_seqgen.QMC.tre")
 ```
-or
+If we had run ASTRAL, instead of bucky we would use:
 ```julia
 astraltree = readMultiTopology("astral/astral.tre")[102] # main tree with BS as node labels
 ```
@@ -587,13 +587,6 @@ net1r = snaq!(net0, raxmlCF, hmax=1, filename="snaq/net1_raxml")
 We can plot the estimated networks:
 ```julia
 using PhyloPlots
-plot(net0, :R);
-```
-
-again, if a plot window didn't pop up, an alternative is to save the plot
-as a pdf and open it outside of julia:
-
-```julia
 R"pdf"("plot3-net0.pdf", width=3, height=3);
 plot(net0, :R);
 R"dev.off()";
@@ -604,7 +597,7 @@ This is okay, because SNaQ infers an *unrooted* (or rather, semi-rooted)
 network. Let's reroot all of our networks with our outgroup.
 
 ```julia
-# R"pdf"("plot4-net012.pdf", width=8, height=3); # to save as pdf if needed
+R"pdf"("plot4-net012.pdf", width=8, height=3); # to save as pdf if needed
 R"layout(matrix(1:3,1,3))"; # to have a panel of 3 plots in 1 figure
 R"par"(mar=[0.1,0.1,0.1,0.5]);
 rootatnode!(net0, "6")
@@ -613,24 +606,24 @@ rootatnode!(net1, "6")
 plot(net1, :R);
 rootatnode!(net2, "6")
 plot(net2, :R);
-# R"dev.off()";
+R"dev.off()";
 ```
 
 The minor hybrid edge crosses other edges, so let's rotate the top/down
 sisters to make the plot nicer. First, we need to know the number of
 the node around which we want to rotate edges.
 ```julia
-# R"pdf"("plot5-net1.pdf", width=8, height=3); # to save as pdf if needed
+R"pdf"("plot5-net1.pdf", width=8, height=3); # to save as pdf if needed
 R"layout"([1 2 3]);  # for 3 plots in 1 figure. [1 2 3] is a 1x3 matrix (of plots here)
 R"par"(mar=[0.1,0.1,0.1,0.5]);
 plot(net1, :R, showNodeNumber=true);
 rotate!(net1, -3)
 plot(net1, :R);
 plot(net1, :R, showGamma=true);
-# R"dev.off()";
+R"dev.off()";
 ```
-<!-- R"png('../../screenshots/net1_gamma.png', width=384, height=288); par(mar=c(0,0,0,0))"; R"dev.off()" -->
-![SNaQ net h=1](screenshots/net1_gamma.png)
+
+![SNaQ net h=1](https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/net1_gamma.png)
 
 Output files
 ------------

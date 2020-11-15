@@ -549,20 +549,8 @@ Recall:
 Documentation
 -------------
 
-- General documentation [here](https://crsl4.github.io/PhyloNetworks.jl/latest)
-- Inside Julia: `?plot`
 
-
-Help/bugs/errors
-----------------
-
-- PhyloNetworks [google group](https://groups.google.com/forum/#!forum/phylonetworks-users)
-- check the [issues](https://github.com/crsl4/PhyloNetworks.jl/issues)
-  open on GitHub, open a new one if the problem that you are encountering is new
-- email us
-
-
-Next: how to [choose](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations)
+## How to [choose](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations)
 the number of reticulations.
  the input is different:
 quartets instead of gene trees. We will use this QMC tree as a starting tree

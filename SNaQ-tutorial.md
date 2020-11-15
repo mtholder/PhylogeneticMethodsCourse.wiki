@@ -1,8 +1,10 @@
 **NOTE** MTH did **not** write this content. It is copied from https://github.com/crsl4/PhyloNetworks.jl/wiki (I only made slight modifications because my course is using a Docker image rather than a cluster)
+# Prereq
 
+  * Download and install Docker for your Operating System
+  * Download the image for this lab from https://files.opentreeoflife.org/scratch/snaq-tutorial.tar.gz (**note** this is a temporary location, I'll move the image to a more standard hub at some point, or remove this tutorial).
 
-from https://github.com/crsl4/PhyloNetworks.jl/wiki/The-Data
-
+# Tutorial
 The sequence alignments, one for each gene, are in nexus format and bundled in a tarball. We first navigate to the data directory:
 
     

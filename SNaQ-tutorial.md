@@ -341,13 +341,13 @@ To run SNaQ, you need
 
 List of estimated unrooted gene trees: plain text file with one tree per line
 in parenthetical format.
-<br><img src="screenshots/treefile.png" width="800">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/treefile.png" width="800">
 
 Table of CF: plain text file or comma-separated file, obtained from TICR pipeline.
-<br><img src="screenshots/CFtable.png" width="800">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/CFtable.png" width="800">
 
 Starting topology: tree or network in parenthetical format
-<br><img src="screenshots/startTree.png" width="400">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/startTree.png" width="400">
 
 Network estimation
 ------------------
@@ -478,10 +478,10 @@ Output files
       (#H7:9.374999128965698::0.42574056046963116,4,(3,(5,(6,((1,2):8.859258713532823)#H7:0.8096935556192413::0.5742594395303688):1.8395730576771743):3.5649233234248294):0.4815558034289685);, with -loglik 119.5463693848075
       (1,2,((4,(3,(5,(6)#H7:::0.5814752796026457):2.7705818610565034):0.0):1.7681838379153163,#H7:::0.41852472039735433):8.365569611574916);, with -loglik 226.60240574282727
 
-  <br><img src="screenshots/directionID.png" width="500">
+  <br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/directionID.png" width="500">
 
 - `.log` file: description of each run, convergence criterion, seed information
-  <br><img src="screenshots/log.png" width="800">
+  <br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/log.png" width="800">
 
 - `.err` file: seed information on runs that failed, empty when nothing failed.
 
@@ -543,7 +543,7 @@ Recall:
   ```
 - Level-1 assumption: no intersecting cycles, so maybe no more hybridizations can be added if
   number of taxa is small
-<br><img src="screenshots/level1.png" width="503">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/level1.png" width="503">
 - The bigger the network to estimate, the more genes are needed (compare bootstrap results between 30 genes and 300 genes).
 
 Documentation
@@ -762,13 +762,13 @@ To run SNaQ, you need
 
 List of estimated unrooted gene trees: plain text file with one tree per line
 in parenthetical format.
-<br><img src="screenshots/treefile.png" width="800">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/treefile.png" width="800">
 
 Table of CF: plain text file or comma-separated file, obtained from TICR pipeline.
-<br><img src="screenshots/CFtable.png" width="800">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/CFtable.png" width="800">
 
 Starting topology: tree or network in parenthetical format
-<br><img src="screenshots/startTree.png" width="400">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/startTree.png" width="400">
 
 Network estimation
 ------------------
@@ -899,10 +899,10 @@ Output files
       (#H7:9.374999128965698::0.42574056046963116,4,(3,(5,(6,((1,2):8.859258713532823)#H7:0.8096935556192413::0.5742594395303688):1.8395730576771743):3.5649233234248294):0.4815558034289685);, with -loglik 119.5463693848075
       (1,2,((4,(3,(5,(6)#H7:::0.5814752796026457):2.7705818610565034):0.0):1.7681838379153163,#H7:::0.41852472039735433):8.365569611574916);, with -loglik 226.60240574282727
 
-  <br><img src="screenshots/directionID.png" width="500">
+  <br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/directionID.png" width="500">
 
 - `.log` file: description of each run, convergence criterion, seed information
-  <br><img src="screenshots/log.png" width="800">
+  <br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/log.png" width="800">
 
 - `.err` file: seed information on runs that failed, empty when nothing failed.
 
@@ -964,7 +964,7 @@ Recall:
   ```
 - Level-1 assumption: no intersecting cycles, so maybe no more hybridizations can be added if
   number of taxa is small
-<br><img src="screenshots/level1.png" width="503">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/level1.png" width="503">
 - The bigger the network to estimate, the more genes are needed (compare bootstrap results between 30 genes and 300 genes).
 
 Documentation

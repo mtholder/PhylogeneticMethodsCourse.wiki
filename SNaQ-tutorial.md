@@ -128,7 +128,7 @@ across machines (not just across nodes of the same machine) by adding an option
 `--machine-file hosts.txt`, where `hosts.txt` is a simple text
 file listing the machines available to use, in the format `user_name@machine_address`.
 This file might look like this:
-<br><img src="screenshots/hosts.png" width="300">
+<br><img src="https://raw.githubusercontent.com/wiki/crsl4/PhyloNetworks.jl/screenshots/hosts.png" width="300">
 
 
 The script created a new directory named `mb-output` (like we asked above),

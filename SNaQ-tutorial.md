@@ -4,6 +4,18 @@
   * Download and install [Docker](https://www.docker.com/get-started) for your Operating System
   * Download the image for this lab from https://files.opentreeoflife.org/scratch/snaq-tutorial.tar.gz (**note** this is a temporary location, I'll move the image to a more standard hub at some point, or remove this tutorial).
 
+To let docker know about the image, run something like:
+
+    docker load < ~/Downloads/snaq-tutorial.tar.gz 
+
+If you stored the `.tar.gz` in your `~/Downloads` folder.
+That should take a little while
+
+Launch a new container from that image using:
+
+    docker run -i -t snaq:v12
+
+
 # Tutorial
 The sequence alignments, one for each gene, are in nexus format and bundled in a tarball. We first navigate to the data directory:
 

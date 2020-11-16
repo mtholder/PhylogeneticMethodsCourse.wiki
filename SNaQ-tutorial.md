@@ -706,6 +706,8 @@ Suggestions
   more on this topic in the package
   [doc](http://crsl4.github.io/PhyloNetworks.jl/latest/man/snaq_plot/#parallel-computations).
 
+## Exiting the Docker container
+You can exit the shell on Docker by typing Control-D or `exit` (and then a Enter or Return)
 
 Troubleshooting
 ---------------
